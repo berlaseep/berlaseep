@@ -21,7 +21,7 @@
 <!--tech stack icons-->
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=linux,bash,py,html,css,github,discord,vscode,kali,obsidian,&perline=14" />
+    <img src="https://skillicons.dev/icons?i=linux,bash,py,html,css,github,discord,vscode,kali,obsidian,netlify&perline=14" />
 </p>
 
 <!--horizontal divider(gradiant)-->
